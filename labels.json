@@ -11,5 +11,7 @@
 			"matchUpdateTypes": ["major"]
 		}
 	],
-	"dependencyDashboardLabels": ["bot 🤖"]
+	"dependencyDashboard": {
+		"labels": ["bot 🤖"]
+	}
 }
